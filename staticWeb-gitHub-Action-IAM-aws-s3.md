@@ -1,4 +1,4 @@
-![Overview of Deployment](https://github.com/mrPrijat/ShreeHit/blob/24077d4047ed4420e9cb7b9e072f0b0bea1c2d5a/screenshoots%20of%20Deploy%20to%20aws%20to%20github%20action/1.png)
+![Overview of Deployment](/staticWeb-gitHub-Action-IAM-aws-s3.md/1.png)
 ![Overview of Deployment](https://github.com/mrPrijat/ShreeHit/blob/697b65db76a7a70db1a13f5833a475ff426a5e01/screenshoots%20of%20Deploy%20to%20aws%20to%20github%20action/2.png)
 ![Overview of Deployment](https://github.com/mrPrijat/ShreeHit/blob/24077d4047ed4420e9cb7b9e072f0b0bea1c2d5a/screenshoots%20of%20Deploy%20to%20aws%20to%20github%20action/3.png)
 ![Overview of Deployment](https://github.com/mrPrijat/ShreeHit/blob/24077d4047ed4420e9cb7b9e072f0b0bea1c2d5a/screenshoots%20of%20Deploy%20to%20aws%20to%20github%20action/7.png)
