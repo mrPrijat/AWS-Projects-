@@ -17,5 +17,5 @@
 ![Overview of Deployment](https://github.com/mrPrijat/AWS-Projects-Reports-With-Screenshots/blob/main/screenshoots-staticWeb-gitHub-Action-IAM-aws-s3/17.png)
 ![Overview of Deployment](https://github.com/mrPrijat/AWS-Projects-Reports-With-Screenshots/blob/main/screenshoots-staticWeb-gitHub-Action-IAM-aws-s3/18.png)
 ![Overview of Deployment](https://github.com/mrPrijat/AWS-Projects-Reports-With-Screenshots/blob/main/screenshoots-staticWeb-gitHub-Action-IAM-aws-s3/19.png)
-![Overview of Deployment](https://github.com/mrPrijat/AWS-Projects-Reports-With-Screenshots/blob/main/screenshoots-staticWeb-gitHub-Action-IAM-aws-s3/20.png)
+![Overview of Deployment](https://github.com/mrPrijat/AWS-Projects-Reports-With-Screenshots/blob/main/screenshoots-staticWeb-gitHub-Action-IAM-aws-s3/20V.png)
 
